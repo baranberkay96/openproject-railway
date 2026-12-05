@@ -1,5 +1,5 @@
 {
-  "name": "OpenProject 17 Community",
+  "name": "OpenProject Community Project Management",
   "description": "Project management: tasks, Gantt, boards, wiki, time tracking, Postgres",
   "category": "Other",
   "tags": [
@@ -178,5 +178,6 @@
         }
       }
     }
-  }
+  },
+  "idSeed": "OpenProject 17 Community"
 }

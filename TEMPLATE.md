@@ -1,6 +1,6 @@
-# OpenProject 17 Community: composer spec
+# OpenProject Community Project Management: composer spec
 
-Listing name: **OpenProject 17 Community**
+Listing name: **OpenProject Community Project Management**
 Description (71 chars): Project management: tasks, Gantt, boards, wiki, time tracking, Postgres
 Category: Other. Icon: `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/openproject.svg`
 Repository: `baranberkay96/openproject-railway` (this folder is the repo root).
